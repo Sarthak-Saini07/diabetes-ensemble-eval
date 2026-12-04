@@ -1,6 +1,7 @@
-pandas>=3.1.2
-numpy>=2.5.5
-scikit-learn>=1.9.1
-imbalanced-learn>=0.14.2
-pyarrow>=26.0.1
-tabulate>=0.10.0
+# Exact versions used to produce the committed splits and README metrics
+pandas==3.1.2
+numpy==2.5.5
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+pyarrow==26.0.1
+tabulate==0.10.0

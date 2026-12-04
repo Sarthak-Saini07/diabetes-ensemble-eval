@@ -1,0 +1,162 @@
+{
+  "data_path": "diabetes_binary_health_indicators_BRFSS2015.csv",
+  "duplicates": "keep",
+  "test_size": 0.2,
+  "n_splits": 5,
+  "random_state": 42,
+  "column_order": [
+    "BMI",
+    "MentHlth",
+    "PhysHlth",
+    "HighBP",
+    "HighChol",
+    "CholCheck",
+    "Smoker",
+    "Stroke",
+    "HeartDiseaseorAttack",
+    "PhysActivity",
+    "Fruits",
+    "Veggies",
+    "HvyAlcoholConsump",
+    "AnyHealthcare",
+    "NoDocbcCost",
+    "DiffWalk",
+    "Sex",
+    "GenHlth",
+    "Age",
+    "Education",
+    "Income"
+  ],
+  "scaled_features": [
+    "BMI",
+    "MentHlth",
+    "PhysHlth"
+  ],
+  "scaler_mean": [
+    28.377961408073162,
+    3.189796199936928,
+    4.250817959634185
+  ],
+  "scaler_scale": [
+    6.598276964478023,
+    7.417595440588827,
+    8.725624601014863
+  ],
+  "n_train": 202944,
+  "n_test": 50736,
+  "train_prevalence": 0.13933400346893723,
+  "test_prevalence": 0.13932907600126143,
+  "audit": {
+    "n_rows": 253680,
+    "n_cols": 22,
+    "n_features": 21,
+    "missing_values": 0,
+    "class_counts": {
+      "0": 218334,
+      "1": 35346
+    },
+    "class_pcts": {
+      "0": 86.07,
+      "1": 13.93
+    },
+    "n_duplicates": 24206,
+    "dup_pct": 9.54,
+    "dup_class_counts": {
+      "0": 23957,
+      "1": 249
+    },
+    "n_ambiguous_patterns": 1566,
+    "n_ambiguous_rows": 5218,
+    "ambiguous_pct": 2.06
+  },
+  "target_coding": {
+    "status": "PASS",
+    "detail": "class 1 = diabetes only; 4,631 prediabetes rows are coded 0"
+  },
+  "leakage": {
+    "index_disjoint": true,
+    "row_conservation_ok": true,
+    "prevalence_preserved": true,
+    "scaler_matches_train_only": true,
+    "scaler_differs_from_full": true,
+    "test_not_resampled": true,
+    "exact_row_overlap_train_test": 6375,
+    "feature_vector_overlap_train_test": 6836
+  },
+  "cv_mean_std": {
+    "LR (Natural, unweighted)": {
+      "recall": [
+        0.15822001032994545,
+        0.007168067877968886
+      ],
+      "balanced_accuracy": [
+        0.5681691876750785,
+        0.003445272269116345
+      ],
+      "roc_auc": [
+        0.8227775663334398,
+        0.001546512183924811
+      ],
+      "pr_auc": [
+        0.4075378308601076,
+        0.004876175655682428
+      ],
+      "brier_score": [
+        0.0988743282907916,
+        0.0003339403928443612
+      ]
+    },
+    "LR (In-fold class_weight='balanced')": {
+      "recall": [
+        0.7656752545281054,
+        0.0021049359855279943
+      ],
+      "balanced_accuracy": [
+        0.7460630720498166,
+        0.0010523954504406837
+      ],
+      "roc_auc": [
+        0.8232923038795598,
+        0.001622095861410484
+      ],
+      "pr_auc": [
+        0.40600827909125703,
+        0.004614291835980255
+      ],
+      "brier_score": [
+        0.17654159618689122,
+        0.0008187127328043685
+      ]
+    },
+    "LR + In-fold RandomUnderSampler": {
+      "recall": [
+        0.766559421573078,
+        0.0021595279800720514
+      ],
+      "balanced_accuracy": [
+        0.7464221441837828,
+        0.0010642505426446069
+      ],
+      "roc_auc": [
+        0.823252705178982,
+        0.0016647292905998753
+      ],
+      "pr_auc": [
+        0.4059885788480413,
+        0.004602627806155434
+      ],
+      "brier_score": [
+        0.1767760064989005,
+        0.0008259543141130563
+      ]
+    }
+  },
+  "versions": {
+    "python": "3.13.18",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scikit-learn": "1.9.1",
+    "imbalanced-learn": "0.14.2",
+    "pyarrow": "26.0.1"
+  }
+}
